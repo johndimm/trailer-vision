@@ -13,6 +13,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.88.0",
     "@johndimm/constellations": "^1.0.12",
+    "@upstash/redis": "^1.41.1",
     "@vercel/analytics": "^2.0.1",
     "next": "16.2.3",
     "react": "19.2.4",
