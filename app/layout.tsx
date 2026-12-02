@@ -37,7 +37,7 @@ export default function RootLayout({
         <NavBar hubUrl={process.env.VITE_HUB_URL || "https://www.johndimm.org"} />
         {children}
         <footer className="w-full border-t border-zinc-800 py-4 text-center text-xs text-zinc-500">
-          © 2026 John Dimm
+          <a href="https://johndimm.org" style={{ color: 'inherit', textDecoration: 'none' }}>© 2027 John Dimm</a>
         </footer>
         <Analytics />
       </body>

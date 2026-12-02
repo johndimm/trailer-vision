@@ -19,7 +19,6 @@ export default function About() {
     <div style={wrap}>
       <div style={bar}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-          <a href={GARDEN_URL} title="All apps — John Dimm" style={iconBtn} aria-label="All apps">🏠</a>
           <span style={{ fontSize: 17, fontWeight: 600, color: '#fff' }}>Trailer Vision</span>
         </div>
         <Link href="/" style={iconBtn}>Open app ↗</Link>

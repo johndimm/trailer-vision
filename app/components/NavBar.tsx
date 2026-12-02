@@ -31,7 +31,7 @@ export default function NavBar({ hubUrl }: { hubUrl?: string }) {
     setMounted(true);
   }, []);
 
-  const homeHref = hubUrl || "http://127.0.0.1:8000";
+  const homeHref = "/";
   const dark = mounted ? isDarkNav(pathname) : pathname === "/" || pathname.startsWith("/constellations");
 
   return (
