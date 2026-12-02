@@ -3960,7 +3960,6 @@ export default function Home() {
     [router],
   );
 
-  const hubUrl = process.env.NEXT_PUBLIC_HUB_URL || "http://127.0.0.1:8000";
   const showChannelPanel = mounted && countCustomChannels(channels) > 0;
 
   return (

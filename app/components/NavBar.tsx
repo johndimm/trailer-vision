@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
-import FilmMusicHomeLink from "./FilmMusicHomeLink";
 
 const LINKS = [
   { href: "/", label: "Player" },
@@ -23,7 +22,7 @@ function isDarkNav(pathname: string): boolean {
   return false;
 }
 
-export default function NavBar({ hubUrl }: { hubUrl?: string }) {
+export default function NavBar() {
   const pathname = usePathname();
   const [mounted, setMounted] = useState(false);
 
@@ -31,7 +30,6 @@ export default function NavBar({ hubUrl }: { hubUrl?: string }) {
     setMounted(true);
   }, []);
 
-  const homeHref = "/";
   const dark = mounted ? isDarkNav(pathname) : pathname === "/" || pathname.startsWith("/constellations");
 
   return (
@@ -48,10 +46,6 @@ export default function NavBar({ hubUrl }: { hubUrl?: string }) {
               : "border-zinc-200 bg-white/95 shadow-[6px_0_12px_rgba(0,0,0,0.06)]"
           }`}
         >
-          <FilmMusicHomeLink
-            variant={dark ? "playerDark" : "surfaceLight"}
-            href={homeHref}
-          />
           <span
             className={`hidden text-sm font-bold tracking-tight whitespace-nowrap sm:inline ${
               dark ? "text-zinc-100" : "text-zinc-900"
